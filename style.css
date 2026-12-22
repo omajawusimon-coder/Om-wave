@@ -1,0 +1,350 @@
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: #04AA6D;
+    font-size: 28px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #222;
+    margin: 0 12px;
+}
+
+.navbar nav a:hover {
+    color: #04AA6D;
+}
+
+.signup-btn {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   HOMEPAGE WELCOME SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #282A35;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    padding: 15px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   HOMEPAGE TUTORIALS
+================================= */
+
+.tutorials {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.tutorials h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.course-card {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.course-card h3 {
+    color: #04AA6D;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    margin-bottom: 20px;
+}
+
+.course-card button {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   TUTORIAL PAGE LAYOUT
+================================= */
+
+.tutorial-layout {
+    display: flex;
+    min-height: 80vh;
+}
+
+
+/* =================================
+   LEFT LESSON SIDEBAR
+================================= */
+
+.lesson-sidebar {
+    width: 260px;
+    background-color: #e7e9eb;
+    padding: 25px 15px;
+    flex-shrink: 0;
+}
+
+.lesson-sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.lesson-sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #222;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.lesson-sidebar a:hover {
+    background-color: #d0d4d7;
+}
+
+.lesson-sidebar a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+
+
+/* =================================
+   MAIN LESSON CONTENT
+================================= */
+
+.lesson-content {
+    flex: 1;
+    max-width: 950px;
+    padding: 40px;
+    margin: 0 auto;
+    background-color: #f4f7fb;
+}
+
+.lesson-content > h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.lesson-subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.lesson-section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.lesson-section h2 {
+    color: #04AA6D;
+    margin-bottom: 15px;
+}
+
+.lesson-section h3 {
+    margin: 20px 0 10px;
+}
+
+.lesson-section p {
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   CODE EXAMPLES
+================================= */
+
+pre {
+    background-color: #282A35;
+    color: #f8f8f2;
+    padding: 20px;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   PREVIOUS AND NEXT BUTTONS
+================================= */
+
+.lesson-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.previous-btn,
+.next-btn {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    background-color: #04AA6D;
+    color: white;
+}
+
+.previous-btn:hover,
+.next-btn:hover {
+    background-color: #038b59;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #282A35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        margin: 0;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .tutorial-layout {
+        flex-direction: column;
+    }
+
+    .lesson-sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .lesson-content {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .lesson-section {
+        padding: 20px;
+    }
+
+    .lesson-content > h1 {
+        font-size: 28px;
+    }
+
+}
